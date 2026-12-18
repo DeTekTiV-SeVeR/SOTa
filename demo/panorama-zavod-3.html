@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Панорама: Завод 3 (пример)</title><link rel="stylesheet" href="pannellum.css">
+<style>body{margin:0;background:#0e0f0e;color:#d8dcd2;font:14px/1.45 system-ui,sans-serif}#pano{width:100%;height:80vh}.info{padding:12px 18px}h1{font-size:17px;font-weight:500;margin:0 0 4px}.sub{color:#8d9486;font-size:13px}</style></head><body>
+<div id="pano"></div>
+<div class="info"><h1>Завод, рельсы у «Балбес 27»: полная панорама</h1><div class="sub">Пример. Тяни мышкой во все стороны, колёсико приближает. 36 скринов с FOV 50 с одной точки (9.5, 1.6, 24.8). Повороты из названий файлов.</div></div>
+<script src="pannellum.js"></script>
+<script>const P='pano-zavod-3/face_';pannellum.viewer('pano',{type:'cubemap',cubeMap:[P+'front.jpg',P+'right.jpg',P+'back.jpg',P+'left.jpg',P+'up.jpg',P+'down.jpg'],autoLoad:true,hfov:100,minHfov:30,maxHfov:120,showControls:true,showFullscreenCtrl:false});</script>
+</body></html>
